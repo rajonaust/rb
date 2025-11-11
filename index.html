@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Rajon Bardhon- Personal Portfolio </title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"> 
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="51">
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light fixed-top shadow py-lg-0 px-4 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
+        <a href="index.html" class="navbar-brand d-block d-lg-none">
+            <h1 class="text-primary fw-bold m-0">ProMan</h1>
+        </a>
+        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-between py-4 py-lg-0" id="navbarCollapse">
+            <div class="navbar-nav ms-auto py-0">
+                <a href="#home" class="nav-item nav-link active">Home</a>
+                <a href="#about" class="nav-item nav-link">About</a>
+                <a href="#skill" class="nav-item nav-link">Skills</a>
+                <a href="#Interested" class="nav-item nav-link">Interested</a>
+            </div>
+            <a href="index.html" class="navbar-brand bg-secondary py-3 px-4 mx-3 d-none d-lg-block">
+                <h1 class="text-primary fw-bold m-0">Rajon Bardhon</h1>
+            </a>
+            <div class="navbar-nav me-auto py-0">
+                <a href="#project" class="nav-item nav-link">Projects</a>
+                <a href="#team" class="nav-item nav-link">Team</a>
+                <a href="#testimonial" class="nav-item nav-link">Publications</a>
+                <a href="#contact" class="nav-item nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+    <!-- Header Start -->
+    <div class="container-fluid bg-light my-6 mt-0" id="home">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 py-6 pb-0 pt-lg-0">
+                    <h3 class="text-primary mb-3">I'm</h3>
+                    <h1 class="display-3 mb-3">Rajon Bardhon</h1>
+                    <h2 class="typed-text-output d-inline"></h2>
+                    <div class="typed-text d-none">Graduate Research Student, Computer & Cyber Sciences, Augusta University ,Georgia, USA </div>
+                    <div class="d-flex align-items-center pt-5">
+                        <a href="https://drive.google.com/file/d/1OICnVeEmwXjKkks8OymEDjB1GI18FUeN/view" class="btn btn-primary py-3 px-4 me-5" target="_blank">Download CV</a>
+                        <!-- Play Button -->
+                        <button type="button" class="btn-play" data-bs-toggle="modal"
+                        data-src="https://www.youtube.com/embed/ksbiCO25vb4"
+                        data-bs-target="#videoModal">
+                            <span></span>
+                        </button>
+                        <h5 class="ms-4 mb-0 d-none d-sm-block">Play Video</h5>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img class="img-fluid" src="img/rajon_Bardhon.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Header End -->
+<!-- Play Button -->
+
+<!-- Video Modal Start -->
+
+<!-- Video Modal Start -->
+<div class="modal modal-video fade" id="videoModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content rounded-0">
+            <div class="modal-header">
+                <h3 class="modal-title" id="exampleModalLabel">Youtube Video</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <!-- 16:9 aspect ratio -->
+                <div class="ratio ratio-16x9">
+                    <iframe class="embed-responsive-item" id="video" src="" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Video Modal End -->
+
+
+    <!-- About Start -->
+    <div class="container-xxl py-6" id="about">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="d-flex align-items-center mb-5">
+                        <div class="years flex-shrink-0 text-center me-4">
+                            <h1 class="display-1 mb-0">9+</h1>
+                            <h5 class="mb-0">Years</h5>
+                        </div>
+                        <h3 class="lh-base mb-0">of working experience as a Lecturer & Researcher</h3>
+                    </div>
+                    <p class="mb-4">I’m from Bangladesh, and I’m passionate about solving challenging problems. I live by a simple rule: “The biggest comeback in life begins with the attitude — never give up.”</p>
+                    <p class="mb-3"><i class="far fa-check-circle text-primary me-3"></i><b>Ph.D. Student</b> at <b>Augusta University</b> under <b>Dr. Gokila Dorai</b>.</p>
+                    <p class="mb-3"><i class="far fa-check-circle text-primary me-3"></i>Researching in <b>Digital Forensics</b> and <b>Machine Learning</b>.</p>
+                    <p class="mb-3"><i class="far fa-check-circle text-primary me-3"></i>Former<b>ACM Programming Contestant</b>  </p>
+                    <p class="mb-3"><i class="far fa-check-circle text-primary me-3"></i>Strong background in <b>competitive problem-solving</b>.</p>
+                    <a class="btn btn-primary py-3 px-5 mt-3" href="https://scholar.google.com/citations?hl=en&user=l4Re3JsAAAAJ&view_op=list_works&sortby=pubdate" target="_blank">Read More</a>
+                </div>
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="row g-3 mb-4">
+                        <div class="col-sm-6">
+                            <img class="img-fluid rounded" src="img/about_1.1.jpeg" alt="">
+                        </div>
+                        <div class="col-sm-6">
+                            <img class="img-fluid rounded" src="img/about_2.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mb-3">
+                        <h5 class="border-end pe-3 me-3 mb-0">OJ Problem Solve</h5>
+                        <h2 class="text-primary fw-bold mb-0" data-toggle="counter-up">1500</h2>
+                    </div>
+                    <p class="mb-4"> I’ve solved over <b>1,500+</b> problems across various online judges, including <b>UVA</b>, <b>Codeforces</b>, and <b>TopCoder</b>.</p>
+</p>
+                    <div class="d-flex align-items-center mb-3">
+                        <h5 class="border-end pe-3 me-3 mb-0">Total Publications</h5>
+                        <h2 class="text-primary fw-bold mb-0" data-toggle="counter-up">15</h2>
+                    </div>
+                    <p class="mb-0"> I’ve <b>contributed to 15+ research papers</b>, exploring topics in VLSI Design, digital forensics, cybersecurity, and applied machine learning.</p>
+.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+
+    <!-- Expertise Start -->
+    <div class="container-xxl py-6 pb-5" id="skill">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <h1 class="display-5 mb-5">Skills & Experience</h1>
+                    <p class="mb-4">: I have a strong ability to identify impactful research problems and develop independent solutions. I’m proficient in <b>C/C++</b> and <b>Python</b>, with a deep passion for <b>algorithm design</b> and analytical problem-solving.</p>
+                    <h3 class="mb-4">My Skills</h3>
+                    <div class="row align-items-center">
+                        <div class="col-md-6">
+                            <div class="skill mb-4">
+                                <div class="d-flex justify-content-between">
+                                    <h6 class="font-weight-bold">C Language</h6>
+                                    <h6 class="font-weight-bold">95%</h6>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar bg-primary" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+                            <div class="skill mb-4">
+                                <div class="d-flex justify-content-between">
+                                    <h6 class="font-weight-bold">C++</h6>
+                                    <h6 class="font-weight-bold">90%</h6>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+                            <div class="skill mb-4">
+                                <div class="d-flex justify-content-between">
+                                    <h6 class="font-weight-bold">Algorithms</h6>
+                                    <h6 class="font-weight-bold">80%</h6>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="skill mb-4">
+                                <div class="d-flex justify-content-between">
+                                    <h6 class="font-weight-bold">Python</h6>
+                                    <h6 class="font-weight-bold">85%</h6>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+                            <div class="skill mb-4">
+                                <div class="d-flex justify-content-between">
+                                    <h6 class="font-weight-bold">Google Colab</h6>
+                                    <h6 class="font-weight-bold">95%</h6>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar bg-dark" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+                            <div class="skill mb-4">
+                                <div class="d-flex justify-content-between">
+                                    <h6 class="font-weight-bold">Java</h6>
+                                    <h6 class="font-weight-bold">80%</h6>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar bg-info" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <ul class="nav nav-pills rounded border border-2 border-primary mb-5">
+                        <li class="nav-item w-50">
+                            <button class="nav-link w-100 py-3 fs-5 active" data-bs-toggle="pill" href="#tab-1">Experience</button>
+                        </li>
+                        <li class="nav-item w-50">
+                            <button class="nav-link w-100 py-3 fs-5" data-bs-toggle="pill" href="#tab-2">Education</button>
+                        </li>
+                    </ul>
+                    <div class="tab-content">
+                        <div id="tab-1" class="tab-pane fade show p-0 active">
+                            <div class="row gy-5 gx-4">
+                                <div class="col-sm-6">
+                                    <h5>Research Assistant </h5>
+                                    <hr class="text-primary my-2">
+                                    <p class="text-primary mb-1">2021 - Present</p>
+                                    <h6 class="mb-0">Augusta University</h6>
+                                </div>
+                                <div class="col-sm-6">
+                                    <h5>Lecturer in CSE</h5>
+                                    <hr class="text-primary my-2">
+                                    <p class="text-primary mb-1">2015 - 2022</p>
+                                    <h6 class="mb-0">Southeast University</h6>
+                                </div>
+                                <div class="col-sm-6">
+                                    <h5>ICPC Contest Coach</h5>
+                                    <hr class="text-primary my-2">
+                                    <p class="text-primary mb-1">2015 - 2022</p>
+                                    <h6 class="mb-0">Southeast University</h6>
+                                </div>
+                                
+                            </div>
+                        </div>
+                        <div id="tab-2" class="tab-pane fade show p-0">
+                            <div class="row gy-5 gx-4">
+                                <div class="col-sm-6">
+                                    <h5>Ph.D. in Computer & Cyber Sciences</h5>
+                                    <hr class="text-primary my-2">
+                                    <p class="text-primary mb-1">2021 - Present</p>
+                                    <h6 class="mb-0">Augusta University, GA , USA </h6>
+                                </div>
+                               
+                                <div class="col-sm-6">
+                                    <h5>B.sc in Computer Sciencenand Engineering</h5>
+                                    <hr class="text-primary my-2">
+                                    <p class="text-primary mb-1">2011 - 2015</p>
+                                    <h6 class="mb-0">Ahsanullah University of Science and Technology , Dhaka , Bangladesh</h6>
+                                </div>
+                                <div class="col-sm-6">
+                                    <h5>H.S.C</h5>
+                                    <hr class="text-primary my-2">
+                                    <p class="text-primary mb-1">2009</p>
+                                    <h6 class="mb-0">Dhaka City College, Dhaka, 2009.</h6>
+                                </div>
+                                <div class="col-sm-6">
+                                    <h5>S.S.C</h5>
+                                    <hr class="text-primary my-2">
+                                    <p class="text-primary mb-1">2007</p>
+                                    <h6 class="mb-0">Willes Little Flower Higher Secondary School, Dhaka, 2007</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Expertise End -->
+
+
+    <!-- Service Start -->
+    <div class="container-fluid bg-light my-5 py-6" id="Interested">
+        <div class="container">
+            <div class="row g-5 mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="col-lg-6">
+                    <h1 class="display-5 mb-0">Interested</h1>
+                </div>
+                <div class="col-lg-6 text-lg-end">
+                    <a class="btn btn-primary py-3 px-5" target="_blank" href="https://github.com/rajonaust/SCOPE">Projects <b>SCOPE</b></a>
+                    <a class="btn btn-primary py-3 px-5" target="_blank" href="https://github.com/rajonaust/AI_Perception">Projects <b>AI_Perception</b></a>
+                </div>
+                
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item d-flex flex-column flex-sm-row bg-white rounded h-100 p-4 p-lg-5">
+                        <div class="bg-icon flex-shrink-0 mb-3">
+                            <i class="fa fa-crop-alt fa-2x text-dark"></i>
+                        </div>
+                        <div class="ms-sm-4">
+                            <h4 class="mb-3">Digital Forensics</h4>
+                            <h6 class="mb-3">Research <span class="text-primary"> Ph.D</span></h6>
+                            <span>Currently working on <b>automated text processing techniques</b> to enhance efficiency and accuracy in digital forensic investigations.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="service-item d-flex flex-column flex-sm-row bg-white rounded h-100 p-4 p-lg-5">
+                        <div class="bg-icon flex-shrink-0 mb-3">
+                            <i class="fa fa-code-branch fa-2x text-dark"></i>
+                        </div>
+                        <div class="ms-sm-4">
+                            <h4 class="mb-3">Algorithm</h4>
+                            <h6 class="mb-3">Research<span class="text-primary"> Ph.D</span></h6>
+                            <span> Developed <b>pruning algorithms</b> to reduce computational overhead in text processing tasks within digital forensics.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item d-flex flex-column flex-sm-row bg-white rounded h-100 p-4 p-lg-5">
+                        <div class="bg-icon flex-shrink-0 mb-3">
+                            <i class="fa fa-code fa-2x text-dark"></i>
+                        </div>
+                        <div class="ms-sm-4">
+                            <h4 class="mb-3">Artificial Intelligenc</h4>
+                            <h6 class="mb-3">Research  <span class="text-primary">Ph.D</span></h6>
+                            <span>Applied <b>topic modeling algorithms</b>  and <b>Transformer-based models</b> to analyze and classify forensic text data</span>
+                        </div>
+                    </div>
+                </div>
+                
+
+            </div>
+        </div>
+    </div>
+    <!-- Service End -->
+
+
+
+    <!-- Team Start -->
+    <div class="container-xxl py-6 pb-5" id="team">
+        <div class="container">
+            <div class="row g-5 mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="col-lg-6">
+                    <h1 class="display-5 mb-0">My Team Members</h1>
+                </div>
+                <div class="col-lg-6 text-lg-end">
+                    <a class="btn btn-primary py-3 px-5" href="https://scholar.google.com/citations?hl=en&user=l4Re3JsAAAAJ">My Google Scholar</a>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="team-item position-relative">
+                        <img class="img-fluid rounded" src="img/1.jpg" alt="">
+                        <div class="team-text bg-white rounded-end p-4">
+                            <div>
+                                <h5><b>Dr. Gokila Dorai</b></h5>
+                                 <a  target="_blank" href="https://www.linkedin.com/in/gokila-dorai/"><b>Assistant Professor at Augusta University</b></a>
+                            </div>
+                            <i class="fa fa-arrow-right fa-2x text-primary"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="team-item position-relative">
+                        <img class="img-fluid rounded" src="img/2.jpg" alt="">
+                        <div class="team-text bg-white rounded-end p-4">
+                            <div>
+                                <h5><b>Brad Boswell</b></h5>
+                                 <a  target="_blank" href="https://www.linkedin.com/in/bradleyboswell/"><b>PhD Candidaten at Augusta University</b></a>
+                            </div>
+                            <i class="fa fa-arrow-right fa-2x text-primary"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="team-item position-relative">
+                        <img class="img-fluid rounded" src="img/3.jpg" alt="">
+                        <div class="team-text bg-white rounded-end p-4">
+                            <div>
+                                <h5><b>Seth Barrett</b></h5>
+                                 <a  target="_blank" href="https://www.linkedin.com/in/seth-barrett-au/"><b>PhD Student at Augusta University</b></a>
+                            </div>
+                            <i class="fa fa-arrow-right fa-2x text-primary"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="team-item position-relative">
+                        <img class="img-fluid rounded" src="img/4.jpg" alt="">
+                        <div class="team-text bg-white rounded-end p-4">
+                            <div>
+                                <h5><b>Md Ashiqur Rahmani</b></h5>
+                                 <a  target="_blank" href="https://www.linkedin.com/in/md-ashiqur-rahman-345692221/"><b>PhD Student at Augusta University</b></a>
+                            </div>
+                            <i class="fa fa-arrow-right fa-2x text-primary"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="team-item position-relative">
+                        <img class="img-fluid rounded" src="img/5.jpg" alt="">
+                        <div class="team-text bg-white rounded-end p-4">
+                            <div>
+                                <h5><b>Al-Amain</b></h5>
+                                 <a  target="_blank" href="https://www.linkedin.com/in/alamain/"><b>Research Assistant at Southeast University</b></a>
+                            </div>
+                            <i class="fa fa-arrow-right fa-2x text-primary"></i>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+    </div>
+    <!-- Team End -->
+
+
+    <!-- Publication Start -->
+    <div class="container-fluid bg-light py-5 my-5" id="testimonial">
+        <div class="container-fluid py-5">
+            <h1 class="display-5 text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">My Selected Publications</h1>
+            <div class="row justify-content-center">
+                <div class="col-lg-3 d-none d-lg-block">
+                    <div class="testimonial-left h-100">
+                        <img class="img-fluid wow fadeIn" data-wow-delay="0.7s" src="img/4 vlsi.png" alt="">
+                        <img class="img-fluid wow fadeIn" data-wow-delay="0.1s" src="img/1 ai ml.png" alt="">
+                        <img class="img-fluid wow fadeIn" data-wow-delay="0.3s" src="img/2 nlp.png" alt="">
+                        <img class="img-fluid wow fadeIn" data-wow-delay="0.5s" src="img/3 cyber.png" alt="">
+                        
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="owl-carousel testimonial-carousel">
+                        <!-- 1 -->
+                        <div class="testimonial-item text-center">
+                            <div class="position-relative mb-5">
+                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/2 nlp.png" alt="">
+                                <div class="testimonial-icon">
+                                    <i class="fa fa-quote-left text-primary"></i>
+                                </div>
+                            </div>
+                            <p class="fs-5 fst-italic">Dorai, Gokila, Pouria Rad, Frank Breitinger, Rajon Bardhan, and Vijayalakshmi Ramasamy. "Mapping the Research Landscape-An Exploratory Analysis of AI Applications in Digital Forensics." In International Conference on Availability, Reliability and Security, pp. 113-130. Cham: Springer Nature Switzerland, 2025.</p>
+                            <hr class="w-25 mx-auto">
+                            <a target="_blank" href="https://drive.google.com/file/d/10gk6_RUGo2DI4FQUQFV69BtZ3W65GgAt/view?usp=sharing"><h5><b>AI & NLP</b></h5></a>
+                            <span>Broad AI applications and trends in digital forensics</span>
+                        </div>
+
+                        <!-- 2 -->
+                        <div class="testimonial-item text-center">
+                            <div class="position-relative mb-5">
+                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/2 nlp.png" alt="">
+                                <div class="testimonial-icon">
+                                    <i class="fa fa-quote-left text-primary"></i>
+                                </div>
+                            </div>
+                            <p class="fs-5 fst-italic">Bardhan, Rajon, Raymond Garay-Paravisini, Gokila Dorai, and Logan Vanputte. "Digital Forensics Analysis of a Financial Mobile Application: Uncovering Security and Privacy Implications." In 2024 International Symposium on Networks, Computers and Communications (ISNCC), pp. 1-8. IEEE, 2024.</p>
+                            <hr class="w-25 mx-auto">
+                            <a target="_blank" href="https://drive.google.com/file/d/113DEQvzp3odMj8bQhzY9MKqY0OYEOV6g/view?usp=sharing"><h5><b>NLP</b></h5></a>
+                            <span>Text classification, topic modeling, and forensic NLP analysis</span>
+                        </div>
+                        <!-- 3 -->
+                        <div class="testimonial-item text-center">
+                            <div class="position-relative mb-5">
+                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/2 nlp.png" alt="">
+                                <div class="testimonial-icon">
+                                    <i class="fa fa-quote-left text-primary"></i>
+                                </div>
+                            </div>
+                            <p class="fs-5 fst-italic">Farabi, Khan Mohammad Al, Gagan Agrawal, Gokila Dorai, Rajon Bardhan, Hoda Maleki, and Thomas E. Kadri. "Evaluating and Extending Techniques for Fine-Grained Text-Topic Prediction for Digital Forensic Data." In International Conference on Digital Forensics and Cyber Crime, pp. 263-278. Cham: Springer Nature Switzerland, 2024.</p>
+                            <hr class="w-25 mx-auto">
+                            <a target="_blank" href="https://drive.google.com/file/d/1pPnFTI3Mrq6b_PzqREiWH-t26YeVccs1/view?usp=sharing"><h5><b>NLP</b></h5></a>
+                            <span>Sentiment analysis, text mining, and content retrieval</span>
+                        </div>
+                        <!-- 4 -->
+                        <div class="testimonial-item text-center">
+                            <div class="position-relative mb-5">
+                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/3 cyber.png" alt="">
+                                <div class="testimonial-icon">
+                                    <i class="fa fa-quote-left text-primary"></i>
+                                </div>
+                            </div>
+                            <p class="fs-5 fst-italic">Barrett, Seth, Alex Salontai, Rajon Bardhan, Gokila Dorai, Esra Akbas, and Patrick Woodell. "Identifying and Analyzing Vault Apps." In IFIP International Conference on Digital Forensics, pp. 63-78. Cham: Springer Nature Switzerland, 2024. </p>
+                            <hr class="w-25 mx-auto">
+                            <a target="_blank" href="https://drive.google.com/file/d/1jCRJIqoAlKnrauFWZ6i5KJeLv2aBBs3l/view?usp=sharing"><h5><b>Digital Forensics & Cybersecurity</b></h5></a>
+                            <span>Mobile app forensics, privacy, and cybersecurity</span>
+                        </div>
+                        <!-- 5 -->
+                        <div class="testimonial-item text-center">
+                            <div class="position-relative mb-5">
+                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/3 cyber.png" alt="">
+                                <div class="testimonial-icon">
+                                    <i class="fa fa-quote-left text-primary"></i>
+                                </div>
+                            </div>
+                            <p class="fs-5 fst-italic">Bardhan, Rajon, Maksuda Rabeya, Mou Mahmood, Badhan Das, and Hanif Bhuiyan. "An Area-efficient 2–to–4 Decoder Design Based on Quantum Dot Cellular Automata." In 2021 International Conference on Science & Contemporary Technologies (ICSCT), pp. 1-5. IEEE, 2021. </p>
+                            <hr class="w-25 mx-auto">
+                            <a target="_blank" href="https://drive.google.com/file/d/1LkOZkYaCLiDPQemd273GLK0sWPNVAFxL/view?usp=sharing"><h5><b>VLSI, Quantum-Dot Cellular Automata (QCA)</b></h5></a>
+                            <span>Area-optimized QCA logic design</span>
+                        </div>
+                        <!-- 6 -->
+                        <div class="testimonial-item text-center">
+                            <div class="position-relative mb-5">
+                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/4 vlsi.png" alt="">
+                                <div class="testimonial-icon">
+                                    <i class="fa fa-quote-left text-primary"></i>
+                                </div>
+                            </div>
+                            <p class="fs-5 fst-italic">Rabeya, Maksuda, Mou Mahmood, Badhan Das, Rajon Bardhan, and Md Hasan Tareque. "An efficient design of 4-to-2 encoder and priority encoder based on 3-dot qca architecture." In 2019 International conference on electrical, computer and communication engineering (ECCE), pp. 1-6. IEEE, 2019. </p>
+                            <hr class="w-25 mx-auto">
+                            <a target="_blank" href="https://drive.google.com/file/d/1tjyIRwe1Mjy614Re8xMjQVY3FUj9p_lJ/view?usp=sharing"><h5><b>VLSI, Quantum-Dot Cellular Automata (QCA)</b></h5></a>
+                            <span>Quantum-dot cellular automata (QCA) logic design</span>
+                        </div>
+                        <!-- 7 -->
+                        <div class="testimonial-item text-center">
+                            <div class="position-relative mb-5">
+                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/4 vlsi.png" alt="">
+                                <div class="testimonial-icon">
+                                    <i class="fa fa-quote-left text-primary"></i>
+                                </div>
+                            </div>
+                            <p class="fs-5 fst-italic">Das, Badhan, Mou Mahmood, Maksuda Rabeya, and Rajon Bardhan. "An effective design of 2: 1 multiplexer and 1: 2 demultiplexer using 3-dot QCA architecture." In 2019 International Conference on Robotics, Electrical and Signal Processing Techniques (ICREST), pp. 570-575. IEEE, 2019. </p>
+                            <hr class="w-25 mx-auto">
+                            <a target="_blank" href="https://drive.google.com/file/d/1OPdiCpzqNOjR0J0tu-0cr6KiNen6vPZt/view?usp=sharing"><h5><b>Quantum-Dot Cellular Automata (QCA), and Hardware Design</b></h5></a>
+                            <span>Efficient interconnect modeling for future VLSI systems</span>
+                        </div>
+                        <!-- 8 -->
+                        <div class="testimonial-item text-center">
+                            <div class="position-relative mb-5">
+                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/4 vlsi.png" alt="">
+                                <div class="testimonial-icon">
+                                    <i class="fa fa-quote-left text-primary"></i>
+                                </div>
+                            </div>
+                            <p class="fs-5 fst-italic">Hasan, Nazmul, Rajon Bardhan, and Hanif Bhuiyan. "Design a lightweight low power multiplier circuits using quantum dot cellular automata architecture." In 2017 20th International Conference of Computer and Information Technology (ICCIT), pp. 1-5. IEEE, 2017. </p>
+                            <hr class="w-25 mx-auto">
+                            <a target="_blank" href="https://drive.google.com/file/d/1eNwX-K_pKLugos366ReyJD5VeL9mOnnX/view?usp=sharing"><h5><b>VLSI and Hardware Design</b></h5></a>
+                            <span>Lightweight computation circuits for nanotechnology-based processors</span>
+                        </div>
+                        <!-- 9 -->
+                        <div class="testimonial-item text-center">
+                            <div class="position-relative mb-5">
+                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/2 nlp.png.png" alt="">
+                                <div class="testimonial-icon">
+                                    <i class="fa fa-quote-left text-primary"></i>
+                                </div>
+                            </div>
+                            <p class="fs-5 fst-italic">Bhuiyan, Hanif, Jinat Ara, Rajon Bardhan, and Md Rashedul Islam. "Retrieving YouTube video by sentiment analysis on user comment." In 2017 IEEE International Conference on Signal and Image Processing Applications (ICSIPA), pp. 474-478. IEEE, 2017. </p>
+                            <hr class="w-25 mx-auto">
+                            <a target="_blank" href="https://drive.google.com/file/d/1Pc4fYhjqNKxa54QAR4ZeuMDE7kN0pvFw/view?usp=sharing"><h5><b>NLP</b></h5></a>
+                            <span>Sentiment analysis, text mining, and content retrieval.</span>
+                        </div>
+                        <!-- 10 -->
+                        <div class="testimonial-item text-center">
+                            <div class="position-relative mb-5">
+                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/4 vlsi.png" alt="">
+                                <div class="testimonial-icon">
+                                    <i class="fa fa-quote-left text-primary"></i>
+                                </div>
+                            </div>
+                            <p class="fs-5 fst-italic"> Bardhan, Rajon, Tania Sultana, and Nusrat Jahan Lisa. "An efficient design of adder/subtractor circuit using quantum dot cellular automata." In 2015 18th International Conference on Computer and Information Technology (ICCIT), pp. 495-500. IEEE, 2015.</p>
+                            <hr class="w-25 mx-auto">
+                            <a target="_blank" href="https://drive.google.com/file/d/14iKuhsKcEGvZN9ZJQDsFVtkH4o0vsw7D/view?usp=sharing"><h5><b> Quantum-Dot Cellular Automata (QCA)</b></h5></a>
+                            <span>Replacing CMOS-based designs with QCA alternatives</span>
+                        </div>
+
+                        <!-- 11 -->
+                        <div class="testimonial-item text-center">
+                            <div class="position-relative mb-5">
+                                <img class="img-fluid rounded-circle border border-secondary p-2 mx-auto" src="img/4 vlsi.png" alt="">
+                                <div class="testimonial-icon">
+                                    <i class="fa fa-quote-left text-primary"></i>
+                                </div>
+                            </div>
+                            <p class="fs-5 fst-italic">Sultana, Tania, Rajon Bardhan, Tangina Firoz Bithee, Zinia Tabassum, and Nusrat Jahan Lisa. "A compact design of n-bit ripple carry adder circuit using QCA architecture." In 2015 IEEE/ACIS 14th International Conference on Computer and Information Science (ICIS), pp. 155-160. IEEE, 2015.</p>
+                            <hr class="w-25 mx-auto">
+                            <a target="_blank" href="https://drive.google.com/file/d/1Rf6EDX4ABC2UFDik_6zKiZt1RYD9dNr9/view?usp=sharing"><h5><b>VLSI</b></h5></a>
+                            <span>Improving propagation delay and layout efficiency</span>
+                        </div>
+
+
+                    </div>
+                </div>
+                <div class="col-lg-3 d-none d-lg-block">
+                    <div class="testimonial-right h-100">
+                       <img class="img-fluid wow fadeIn" data-wow-delay="0.1s" src="img/1 ai ml.png" alt="">
+                        <img class="img-fluid wow fadeIn" data-wow-delay="0.3s" src="img/2 nlp.png" alt="">
+                        <img class="img-fluid wow fadeIn" data-wow-delay="0.5s" src="img/3 cyber.png" alt="">
+                       
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Publication End -->
+
+
+    <!-- Contact Start -->
+    <div class="container-xxl pb-5" id="contact">
+        <div class="container py-5">
+            <div class="row g-5 mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="col-lg-6">
+                    <h1 class="display-5 mb-0">Contact</h1>
+                </div>
+                <div class="col-lg-6 text-lg-end">
+                    <a class="btn btn-primary py-3 px-5" href="https://t.me/rajonbardhan">Send Me Text On Telegram</a>
+                </div>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-5 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <p class="mb-2">City:</p>
+                    <h3 class="fw-bold">Augusta, Georgia, USA</h3>
+                    <hr class="w-100">
+                    <p class="mb-2">Mail:</p>
+                    <h3 class="fw-bold">RBARDHAN@augusta.edu</h3>
+                    <hr class="w-100">
+                    <p class="mb-2">Mail (Personal):</p>
+                    <h3 class="fw-bold">rajonbardhan@gmail.com</h3>
+                    <hr class="w-100">
+                    <p class="mb-2">Follow me:</p>
+                    <div class="d-flex pt-2">
+                        <a class="btn btn-square btn-primary me-2" href="https://www.linkedin.com/in/rajon-bardhan-7b7b24a0/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a class="btn btn-square btn-primary me-2" href="" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-square btn-primary me-2" href="https://www.facebook.com/rajonbardhan122" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-primary me-2" href="https://www.youtube.com/channel/UCvILtJxdY3P8W3T53uxh79w" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a class="btn btn-square btn-primary me-2" href="" target="_blank"><i class="fab fa-github"></i></a>
+            
+                    </div>
+                </div>
+                <div class="col-lg-7 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <p class="mb-4"></p>
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="name" placeholder="Your Name">
+                                    <label for="name">Your Name</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="email" class="form-control" id="email" placeholder="Your Email">
+                                    <label for="email">Your Email</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="subject" placeholder="Subject">
+                                    <label for="subject">Subject</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <textarea class="form-control" placeholder="Leave a message here" id="message" style="height: 100px"></textarea>
+                                    <label for="message">Message</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button class="btn btn-primary py-3 px-5" type="submit">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Contact End -->
+
+
+    <!-- Map Start -->
+    <div class="container-xxl pt-5 px-0 wow fadeInUp" data-wow-delay="0.1s">
+        <div class="container-xxl pt-5 px-0">
+            <div class="bg-dark">
+                <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3001156.4288297426!2d-78.01371936852176!3d42.72876761954724!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4ccc4bf0f123a5a9%3A0xddcfc6c1de189567!2sNew%20York%2C%20USA!5e0!3m2!1sen!2sbd!4v1603794290143!5m2!1sen!2sbd"
+                frameborder="0" style="width: 100%; height: 450px; border:0;" allowfullscreen="" aria-hidden="false"
+                tabindex="0"></iframe>
+            </div>
+        </div>
+    </div>
+    <!-- Map End -->
+
+
+    <!-- Copyright Start -->
+    <div class="container-fluid bg-dark text-white py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        &copy; <a class="border-bottom text-secondary" href="https://www.linkedin.com/in/rajon-bardhan/">Rajon Bardhon</a>, All Right Reserved.
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/typed/typed.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+ <!-- ✅ Add this JS at the end (before </body>) -->
+<script>
+    let videoSrc = "";
+
+    document.querySelectorAll('.btn-play').forEach(btn => {
+        btn.addEventListener('click', function () {
+            videoSrc = this.getAttribute("data-src");
+        });
+    });
+
+    document.getElementById('videoModal').addEventListener('shown.bs.modal', function () {
+        document.getElementById('video').src = videoSrc + "?autoplay=1&modestbranding=1&rel=0";
+    });
+
+    document.getElementById('videoModal').addEventListener('hide.bs.modal', function () {
+        document.getElementById('video').src = "";
+    });
+</script>
+</body>
+
+</html>
